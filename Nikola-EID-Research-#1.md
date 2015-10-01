@@ -16,8 +16,20 @@ The current value proposition, in the mind of the group, is a smart keychain. Th
 
 This value proposition serves a good fit to the customer segment as it is able to greatly reduce the anxiety of possession loss. Furthermore, the gain of fully experiencing their travels would be realized by freeing their mind from worrying less about their three main jobs (as a result of item security).
 
+An interesting possible feature of this device is modularity – the ability for the keychain device not only to communicate with a phone, but also with other identical devices that are tracking separate items. For example, if your passport pouch and backpack each had this device, the information of their distance could be relayed to your phone in a chained manner. This would allow you to be alerted if one object leaves another that it was supposed to be tethered to.
+
 # **Competitive Landscape**
 
+The current landscape in the smart connected item tracking device is plentiful, but not so diverse. This is due to the relatively simple goals and few methods of solving. 
 
+One of the top competitors for the market is Tile – a $25 waterproof keychain that connects to your phone. A notable feature is its ability to crowd-source information on the location of a lost item through other users devices. A notable drawback is its limited battery life (to one year) and its irreplaceability.
+
+Another to competitor is TrackR, which has the exact same features as Tile, as well as a comparable price. However, the battery is replaceable (on a certain model), which increases it's long-term value. A notable drawback is its need for an additional jacket to be water-proof.
+
+Another competing product is the Elgato Smart Key, which includes the feature of setting reminders based on proximity to the device. 
+
+One feature which all these existing products are missing is the ability to chain devices (make modular).
 
 # **Additional Information Needed**
+
+From the above research, not only is our type of value proposition technologically feasible, its been done to death. In fact, the only new feature which our product may be able to offer is chaining devices. However, the market segment desire for such a feature, is yet unknown. Competitive customer interviews would be optimal in determining the desirability of our stance on item loss prevention.
